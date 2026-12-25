@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form & Table</title>
+</head>
+<body>
+
+    <!-- Main Heading -->
+    <h1>Student Registration Form</h1>
+
+    <!-- Simple Form -->
+    <form>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="email">Email ID:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course">
+            <option value="html">HTML & CSS</option>
+            <option value="js">JavaScript</option>
+            <option value="python">Python</option>
+        </select><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <hr>
+
+    <!-- Simple Table -->
+    <h2>Course Schedule</h2>
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Timing</th>
+        </tr>
+        <tr>
+            <td>HTML & CSS</td>
+            <td>2 Weeks</td>
+            <td>10:00 AM</td>
+        </tr>
+        <tr>
+            <td>JavaScript</td>
+            <td>4 Weeks</td>
+            <td>11:30 AM</td>
+        </tr>
+    </table>
+
+</body>
+</html>
